@@ -6,9 +6,9 @@ The dashboard analyzes Walmart weekly sales data to help business decision-maker
 
 ## 🚀 Live Dashboard
 
-**[Open Walmart Executive BI Dashboard](YOUR_STREAMLIT_APP_URL)**
+**[Open Walmart Executive BI Dashboard](https://walmart-dashboard-y4czpq23hhesxasus3borx.streamlit.app/)**
 
-*Replace the placeholder with your deployed Streamlit Community Cloud URL.*
+
 
 ## 📊 Dataset
 
@@ -99,7 +99,7 @@ walmart-bi-dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rwanharby/Walmart-Dashboard
 cd walmart-bi-dashboard
 ```
 
