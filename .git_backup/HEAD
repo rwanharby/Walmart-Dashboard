@@ -1,6 +1,0 @@
-0000000000000000000000000000000000000000 ca16485316115e0811ee2ce3f6cccec5f6702218 Rwan Harby <rwan@example.com> 1796253809 +0000	commit (initial): chore: add gitignore, requirements and dark theme config
-ca16485316115e0811ee2ce3f6cccec5f6702218 be699ba8bef936a850c556dd098cf3fd4a01a266 Rwan Harby <rwan@example.com> 1796253809 +0000	commit: feat: add Walmart sales dataset
-be699ba8bef936a850c556dd098cf3fd4a01a266 b13272dee67d18f0f47ba31d5034c95da9e7bfd8 Rwan Harby <rwan@example.com> 1796253809 +0000	commit: feat: add filtering, KPI and insight logic
-b13272dee67d18f0f47ba31d5034c95da9e7bfd8 833bf930d4bc4c98c4b574771f7c31f939c199ca Rwan Harby <rwan@example.com> 1796253809 +0000	commit: feat: build interactive Walmart executive BI dashboard
-833bf930d4bc4c98c4b574771f7c31f939c199ca 545eefa89ee0bc575162c86b33c476f52f629e1a Rwan Harby <rwan@example.com> 1796253809 +0000	commit: docs: add README with findings and recommendations
-545eefa89ee0bc575162c86b33c476f52f629e1a 3f8df6585653fd7086448bd55e93bd7bec683bfe Rwan Harby <rwan@example.com> 1796255063 +0000	commit: style: switch dashboard to bright light theme with vivid colours

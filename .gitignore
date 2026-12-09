@@ -31,3 +31,6 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+
+# Old Git backup
+.git_backup/
