@@ -37,7 +37,7 @@ The dataset includes weekly sales, store information, holiday indicators, temper
 ## 📸 Dashboard Screenshots
 
 ### Executive Dashboard
-![Main Dashboard](screenshots/dashboard.png)
+![Main Dashboard](screenshots/Dashboard.png)
 
 ### Sales Trend Analysis
 ![Sales Trend](screenshots/sales-trend.png)
